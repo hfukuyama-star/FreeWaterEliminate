@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "agenticnotetaking": {
+      "source": {
+        "source": "github",
+        "repo": "agenticnotetaking/arscontexta"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "arscontexta@agenticnotetaking": true
+  }
+}
