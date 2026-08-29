@@ -1,0 +1,12 @@
+# Core (kinetic model, simulation, least-squares estimation)
+numpy>=1.22
+scipy>=1.8
+
+# Optional: DNN parameter estimation (paper method)
+torch>=2.0
+
+# Optional: NIfTI image I/O
+nibabel>=4.0
+
+# Development
+pytest>=7.0
